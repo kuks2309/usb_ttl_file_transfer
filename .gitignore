@@ -1,0 +1,19 @@
+# Runtime artifacts
+*.log
+*.log.err
+*.pid
+
+# Output / received files
+received/
+*_extracted/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
